@@ -5,7 +5,7 @@
 **The almadar.io website and the repo that also hosts the orb.almadar.io site, tests, templates and skills.**
 
 [![CI](https://github.com/almadar-io/almadar/actions/workflows/ci.yml/badge.svg)](https://github.com/almadar-io/almadar/actions/workflows/ci.yml)
-[![License: BSL 1.1](https://img.shields.io/badge/license-BSL%201.1-blue)](LICENSE)
+[![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue)](LICENSE)
 
 </div>
 
@@ -65,4 +65,4 @@ Open gaps are in `Almadar_Gaps.md`. Work on `main` only; never publish from here
 - [Orb language docs](https://orb.almadar.io/docs/getting-started/introduction)
 
 ## License
-Business Source License 1.1, Licensor Almadar FZE; production use for non-commercial purposes and internal evaluation is granted, and the license converts to Apache 2.0 on 2030-02-01. See [LICENSE](LICENSE).
+[Functional Source License 1.1, Apache 2.0 future license](LICENSE) (FSL-1.1-ALv2): free for any use except a competing product or service; each release becomes Apache 2.0 two years after it ships.
