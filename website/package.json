@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "build": "node ../orb/scripts/build-site.mjs --organism std-almadar-website --origin https://almadar.io",
-    "deploy": "npx firebase-tools deploy --only hosting:main --project kflow-b3a39"
+    "deploy": "cd ../.. && orb-dev fleet deploy --target box --only almadar-main",
+    "deploy:local": "cd ../.. && orb-dev fleet deploy --target local --only almadar-main"
   },
   "devDependencies": {
     "@almadar-io/behaviors": "^0.16.194",
