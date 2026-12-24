@@ -1,7 +1,7 @@
 {
   "name": "@almadar/website",
   "version": "2.0.0",
-  "description": "almadar.io — built from the std-almadar-website .lolo organism",
+  "description": "almadar.io — private AI agents on your own infrastructure; built from the std-almadar-website .lolo organism",
   "private": true,
   "type": "module",
   "scripts": {
