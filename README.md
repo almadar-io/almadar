@@ -5,7 +5,7 @@
 **The almadar.io website and the repo that also hosts the orb.almadar.io site, tests, templates and skills.**
 
 [![CI](https://github.com/almadar-io/almadar/actions/workflows/ci.yml/badge.svg)](https://github.com/almadar-io/almadar/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 
 </div>
 
@@ -65,4 +65,4 @@ Open gaps are in `Almadar_Gaps.md`. Work on `main` only; never publish from here
 - [Orb language docs](https://orb.almadar.io/docs/getting-started/introduction)
 
 ## License
-[MIT](LICENSE).
+[Apache 2.0](LICENSE).

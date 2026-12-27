@@ -53,4 +53,4 @@ Each skill contains a `SKILL.md` file with:
 
 ## License
 
-[MIT](./LICENSE).
+[Apache 2.0](./LICENSE).
