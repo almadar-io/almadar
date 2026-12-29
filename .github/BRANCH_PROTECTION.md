@@ -50,7 +50,6 @@ main
 1. Go to https://github.com/almadar-io/almadar/settings/pages
 2. Under "Build and deployment":
    - Source: GitHub Actions
-3. The `deploy-website.yml` workflow will handle deployments automatically
 
 ## Secrets Required
 
